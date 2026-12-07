@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/avatar.png" width="180" alt="Zoran Ruvidić" style="border-radius:50%">
+</p>
+
 <h1 align="center">Zoran Ruvidić</h1>
 
 <p align="center">
